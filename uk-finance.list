@@ -1,0 +1,117 @@
+# UK Finance Ruleset (103 pure domain rules)
+# Banks: Lloyds (35) / Zopa (27) / Monzo (21) / Zilch (20)
+# Compatible with: Surge / Shadowrocket / Loon / Stash / Clash (Mihomo classical rule-provider)
+# Placement: MUST be placed ABOVE generic rules (.uk / Proxy / AdBlock / AppsFlyer DIRECT)
+# Policy Group: Manual select (fixed UK residential IP), DO NOT use url-test / auto-switch
+# Curated by @0xmason (2026-11-26)
+
+# --- Lloyds (35) ---
+DOMAIN-SUFFIX,lloydsbank.com
+DOMAIN-SUFFIX,lloydsbank.co.uk
+DOMAIN-SUFFIX,lloydsbankdirectinvestmentsonline.co.uk
+DOMAIN,lloyds.aptap.co.uk
+DOMAIN,lloydsbank.aptap.co.uk
+DOMAIN,travel-lloyds.gigs.com
+DOMAIN,lloyds-travel-uk.gigs.com
+DOMAIN-SUFFIX,lloyds.insuremotor.co.uk
+DOMAIN-SUFFIX,lloydsbankmotorinsurance.insure-systems.co.uk
+DOMAIN,lloyds.agriapet.co.uk
+DOMAIN,lloyds-quote.agriapet.co.uk
+DOMAIN,lloyds.assurant-tradein.co.uk
+DOMAIN-SUFFIX,clublloyds.com
+DOMAIN-SUFFIX,lloydsbankpremier.com
+DOMAIN,phylax.lloydsbanking.com
+DOMAIN,lloydsbankinggroup.tt.omtrdc.net
+DOMAIN,lloydsbankinggroup.d3.sc.omtrdc.net
+DOMAIN,bf10006sbr.bf.dynatrace.com
+DOMAIN,l.aptap.co.uk
+DOMAIN,optimisation.data.lloydsbankinggroup.com
+DOMAIN,lloydsbankinggroup.eu.qualtrics.com
+DOMAIN,zn3wyma4xs4oqh2ct-lloydsbankinggroup.siteintercept.qualtrics.com
+DOMAIN,content.lloydsbankinggroup.com
+DOMAIN-SUFFIX,lloydsbankeconveyancing.com
+DOMAIN-SUFFIX,asynchronousmessaging.dashboard.co.uk
+DOMAIN,analytics.data.lloydsbankinggroup.com
+DOMAIN,lloydsbankinggroup-col.cjteradata.com
+DOMAIN,scv-lloydsbank.secure.scottishwidows.co.uk
+DOMAIN,channel-cards-auth.lloydsbankinggroup.com
+DOMAIN,channel-cards-html.lloydsbankinggroup.com
+DOMAIN,channel-cards-auth-api.lloydsbankinggroup.com
+DOMAIN,secure-channel-cards-auth.lloydsbankinggroup.com
+DOMAIN,secure-channel-cards-auth-api.lloydsbankinggroup.com
+DOMAIN,idv-callback.lloydsbanking.com
+DOMAIN,webapi-idv.lloydsbanking.com
+
+# --- Zopa (27) ---
+DOMAIN-SUFFIX,zopa.com
+DOMAIN,zopa.me
+DOMAIN,zopa.onelink.me
+DOMAIN,zopa-ai-prod-9drayigz.livekit.cloud
+DOMAIN,zopa.my-budget.co.uk
+DOMAIN,mcy3by64m9q8cbw9sx8d81xstm6m.device.marketingcloudapis.com
+DOMAIN,zopa-acf7f.firebaseio.com
+DOMAIN-SUFFIX,zopa-energy.com
+DOMAIN,o205295.ingest.sentry.io
+DOMAIN-SUFFIX,dividebuy.co.uk
+DOMAIN,zopa.co.uk
+DOMAIN,www.zopa.co.uk
+DOMAIN,www.zopa-broadband.com
+DOMAIN,zopa-ai-prod-9drayigz.turn.livekit.cloud
+DOMAIN,tnthc4jwdl4.live.verygoodproxy.com
+DOMAIN,o205295.ingest.us.sentry.io
+DOMAIN,h6wmjp.launches.appsflyersdk.com
+DOMAIN,h6wmjp.inapps.appsflyersdk.com
+DOMAIN,h6wmjp.skadsdkless.appsflyersdk.com
+DOMAIN,h6wmjp.cdn-settings.appsflyersdk.com
+DOMAIN,h6wmjp.gcdsdk.appsflyersdk.com
+DOMAIN,h6wmjp.conversions.appsflyersdk.com
+DOMAIN,h6wmjp.attr.appsflyersdk.com
+DOMAIN,h6wmjp.dlsdk.appsflyersdk.com
+DOMAIN,h6wmjp.onelink.appsflyersdk.com
+DOMAIN,h6wmjp.register.appsflyersdk.com
+DOMAIN,mcy3by64m9q8cbw9sx8d81xstm6m.pub.sfmc-content.com
+
+# --- Monzo (21) ---
+DOMAIN-SUFFIX,monzo.com
+DOMAIN-SUFFIX,monzo.me
+DOMAIN-SUFFIX,monzo-alt.net
+DOMAIN,monzo.statuspage.io
+DOMAIN,o23827.ingest.sentry.io
+DOMAIN,monzo.qover.com
+DOMAIN,monzo.assurant.co.uk
+DOMAIN,monzo-travel.zendesk.com
+DOMAIN,mondo-production-image-uploads.s3.eu-west-1.amazonaws.com
+DOMAIN,portal.monzo-assurant.com
+DOMAIN,mondo-logo-cache.appspot.com
+DOMAIN,monzo-prod-user-images.imgix.net
+DOMAIN,o23827.ingest.us.sentry.io
+DOMAIN,57dca9cb5ac7.eu-west-1.sdk.awswaf.com
+DOMAIN,57dca9cb5ac7.33995df2.eu-west-1.token.awswaf.com
+DOMAIN,monzo-prod-s3bucketcreator-ffs-web-export.s3-eu-west-1.amazonaws.com
+DOMAIN,we83.adj.st
+DOMAIN,7xk1w9wdmzr1.statuspage.io
+DOMAIN,monzo-prod-qr-challenge.s3.eu-west-1.amazonaws.com
+DOMAIN-SUFFIX,monzo.co.uk
+DOMAIN,monzo.report-uri.com
+
+# --- Zilch (20) ---
+DOMAIN-SUFFIX,zilch.com
+DOMAIN-SUFFIX,payzilch.com
+DOMAIN,zilch.onelink.me
+DOMAIN,7l353r0wt5gp.statuspage.io
+DOMAIN,zilch.statuspage.io
+DOMAIN,tntpxzcgjht.live.verygoodproxy.com
+DOMAIN,c06rzx4o-ios.mobile-messenger.eu.intercom.io
+DOMAIN,payzilch.eu.auth0.com
+DOMAIN,klximz.cdn-settings.appsflyersdk.com
+DOMAIN,klximz.launches.appsflyersdk.com
+DOMAIN,klximz.inapps.appsflyersdk.com
+DOMAIN,klximz.skadsdkless.appsflyersdk.com
+DOMAIN,klximz.gcdsdk.appsflyersdk.com
+DOMAIN,klximz.conversions.appsflyersdk.com
+DOMAIN,klximz.attr.appsflyersdk.com
+DOMAIN,klximz.dlsdk.appsflyersdk.com
+DOMAIN,klximz.onelink.appsflyersdk.com
+DOMAIN,klximz.register.appsflyersdk.com
+DOMAIN,zilch-api.arkoselabs.com
+DOMAIN,tntu0otq7qr.live-eu-1.verygoodproxy.com
