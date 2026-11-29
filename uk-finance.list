@@ -1,5 +1,5 @@
-# UK Finance Ruleset (103 pure domain rules)
-# Banks: Lloyds (35) / Zopa (27) / Monzo (21) / Zilch (20)
+# UK Finance Ruleset (109 pure domain rules)
+# Banks: Lloyds (35) / Zopa (27) / Monzo (21) / Zilch (20) / HSBC UK (5) / PayPal UK (1)
 # Compatible with: Surge / Shadowrocket / Loon / Stash / Clash (Mihomo classical rule-provider)
 # Placement: MUST be placed ABOVE generic rules (.uk / Proxy / AdBlock / AppsFlyer DIRECT)
 # Policy Group: Manual select (fixed UK residential IP), DO NOT use url-test / auto-switch
@@ -115,3 +115,15 @@ DOMAIN,klximz.onelink.appsflyersdk.com
 DOMAIN,klximz.register.appsflyersdk.com
 DOMAIN,zilch-api.arkoselabs.com
 DOMAIN,tntu0otq7qr.live-eu-1.verygoodproxy.com
+
+# --- HSBC UK (5) ---
+# UK-exclusive domains only (does not affect HSBC HK / CN / US / global hsbc.com)
+DOMAIN-SUFFIX,hsbc.co.uk
+DOMAIN-SUFFIX,hsbc.uk
+DOMAIN-SUFFIX,hsbcinsurance.co.uk
+DOMAIN-SUFFIX,hsbcprivatebank.co.uk
+DOMAIN-SUFFIX,hsbcinnovationbanking.co.uk
+
+# --- PayPal UK (1) ---
+# UK entry domain only (does not affect global paypal.com / other regions)
+DOMAIN-SUFFIX,paypal.co.uk
