@@ -10,7 +10,7 @@
 
 | 文件 | 覆盖银行 / 机构 | 条数 | Raw 订阅链接 |
 |---|---|---|---|
-| `uk-finance.list` | Lloyds（小马）35 · Zopa 27 · Monzo 21 · Zilch 20 | 103 | `https://raw.githubusercontent.com/masonweb3/finance-rules/main/uk-finance.list` |
+| `uk-finance.list` | Lloyds（小马）35 · Zopa 27 · Monzo 21 · Zilch 20 · HSBC UK 5 · PayPal UK 1 | 109 | `https://raw.githubusercontent.com/LLYSZY/finance-rules/main/uk-finance.list` |
 
 ## 使用前两条硬性要求
 
@@ -24,7 +24,7 @@
 在 `[Rule]` 最顶部加入：
 
 ```ini
-RULE-SET,https://raw.githubusercontent.com/masonweb3/finance-rules/main/uk-finance.list,英国金融
+RULE-SET,https://raw.githubusercontent.com/LLYSZY/finance-rules/main/uk-finance.list,英国金融
 ```
 
 ### Clash / Mihomo
@@ -37,7 +37,7 @@ rule-providers:
     type: http
     behavior: classical
     format: text
-    url: "https://raw.githubusercontent.com/masonweb3/finance-rules/main/uk-finance.list"
+        url: "https://raw.githubusercontent.com/LLYSZY/finance-rules/main/uk-finance.list"
     path: ./ruleset/uk-finance.list
     interval: 86400
 ```
